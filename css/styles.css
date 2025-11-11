@@ -1,0 +1,40 @@
+/* Dasar */
+:root{
+  --bg:#f6f8fa;--card:#ffffff;--accent:#2b8aef;--text:#213547;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Segoe UI, Roboto, system-ui, Arial;color:var(--text);background:var(--bg)}
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+a{color:var(--accent);text-decoration:none}
+
+/* Header */
+.site-header{background:#fff;border-bottom:1px solid #e6eef8}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 1rem}
+.logo{margin:0;font-size:1.2rem}
+.nav a{margin-left:1rem;font-weight:600}
+
+/* Hero */
+.hero{padding:3rem 0;background:linear-gradient(180deg, #eef7ff 0%, transparent 100%)}
+.hero h2{margin:0 0 0.5rem;font-size:1.6rem}
+.hero p{margin:0 0 1rem;color:#4b6b85}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:0.5rem 0.9rem;border-radius:6px}
+
+/* Features */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0}
+.card{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 1px 3px rgba(33,53,71,0.06)}
+.card h3{margin-top:0}
+
+/* Contact */
+.contact-form{display:grid;gap:0.5rem;max-width:600px}
+.contact-form input,.contact-form textarea{width:100%;padding:0.5rem;border:1px solid #d9e6f5;border-radius:6px}
+.contact-form label{font-size:0.9rem;color:#314b63}
+
+/* Footer */
+.site-footer{padding:0.8rem 0;text-align:center;color:#6b7f90}
+
+/* Responsif */
+@media (max-width:760px){
+  .features{grid-template-columns:1fr}
+  .nav{display:none}
+  .hero{padding:2rem 0}
+}
