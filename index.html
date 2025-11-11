@@ -3,65 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Situs Sederhana — Demo</title>
+  <title>Kalkulator Sederhana</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <h1 class="logo">DemoSite</h1>
-      <nav class="nav">
-        <a href="#">Beranda</a>
-        <a href="#features">Fitur</a>
-        <a href="#contact">Kontak</a>
-      </nav>
-    </div>
-  </header>
+  <div class="calc-container">
+    <div class="calculator">
+      <div class="display" id="display">0</div>
+      <div class="buttons">
+        <button class="btn-func" data-action="clear">C</button>
+        <button class="btn-func" data-action="delete">DEL</button>
+        <button class="btn-func" data-action="percent">%</button>
+        <button class="btn-op" data-action="divide">÷</button>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <h2>Website sederhana dengan HTML & CSS</h2>
-        <p>Membuat tampilan bersih dan responsif, tetap ringkas.</p>
-        <a class="btn" href="#features">Lihat Fitur</a>
+        <button class="btn-num" data-num="7">7</button>
+        <button class="btn-num" data-num="8">8</button>
+        <button class="btn-num" data-num="9">9</button>
+        <button class="btn-op" data-action="multiply">×</button>
+
+        <button class="btn-num" data-num="4">4</button>
+        <button class="btn-num" data-num="5">5</button>
+        <button class="btn-num" data-num="6">6</button>
+        <button class="btn-op" data-action="subtract">−</button>
+
+        <button class="btn-num" data-num="1">1</button>
+        <button class="btn-num" data-num="2">2</button>
+        <button class="btn-num" data-num="3">3</button>
+        <button class="btn-op" data-action="add">+</button>
+
+        <button class="btn-num btn-zero" data-num="0">0</button>
+        <button class="btn-num" data-action="decimal">.</button>
+        <button class="btn-eq" data-action="equals">=</button>
       </div>
-    </section>
-
-    <section id="features" class="features container">
-      <article class="card">
-        <h3>Responsif</h3>
-        <p>Tata letak menyesuaikan perangkat kecil hingga besar.</p>
-      </article>
-      <article class="card">
-        <h3>Ringan</h3>
-        <p>Hanya HTML dan CSS — cepat dimuat.</p>
-      </article>
-      <article class="card">
-        <h3>Mudah Dikustom</h3>
-        <p>Gaya sederhana agar mudah diubah sesuai kebutuhan.</p>
-      </article>
-    </section>
-
-    <section id="contact" class="container contact">
-      <h3>Kontak</h3>
-      <form class="contact-form" action="#" novalidate>
-        <label>
-          Nama
-          <input type="text" name="name" placeholder="Nama Anda">
-        </label>
-        <label>
-          Pesan
-          <textarea name="message" rows="4" placeholder="Tulis pesan..."></textarea>
-        </label>
-        <button class="btn" type="submit">Kirim</button>
-      </form>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <small>&copy; 2025 DemoSite. Semua hak dilindungi.</small>
     </div>
-  </footer>
+    <footer>
+      <small>&copy; 2025 Kalkulator Sederhana</small>
+    </footer>
+  </div>
+  <script src="js/calculator.js"></script>
 </body>
 </html>
